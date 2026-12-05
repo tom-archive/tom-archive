@@ -1,23 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-stylesheet type="text/xsl" href="https://tom-archive.github.io/tom-archive/sitemap.xsl"?>
+<?xml-stylesheet type="text/xsl" href="https://tomarchive.com/sitemap.xsl"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 <url>
-<loc>https://tom-archive.github.io/tom-archive/</loc>
+<loc>https://tomarchive.com/</loc>
 </url>
 <url>
-<loc>https://tom-archive.github.io/tom-archive/test-1/</loc>
-<lastmod>2026-11-21T18:32:19+11:00</lastmod>
+<loc>https://tomarchive.com/about/</loc>
+<lastmod>2026-12-05T11:53:35+11:00</lastmod>
+</url>
+<url>
+<loc>https://tomarchive.com/through-a-hat-darkly/</loc>
+<lastmod>2026-12-05T11:54:57+11:00</lastmod>
 <image:image>
-<image:loc>https://tom-archive.github.io/tom-archive/media/posts/3/mr-cup-fabien-barral-o6GEPQXnqMY-unsplash-2.jpg</image:loc>
+<image:loc>https://tomarchive.com/media/posts/8/Hat-5-Cottesloe.jpg</image:loc>
 <image:title><![CDATA[]]></image:title>
 </image:image>
 <image:image>
-<image:loc>https://tom-archive.github.io/tom-archive/media/posts/3/mr-cup-fabien-barral-o6GEPQXnqMY-unsplash.jpg</image:loc>
+<image:loc>https://tomarchive.com/media/posts/8/gallery/Hat-1-Kings-Park-2-thumbnail.jpg</image:loc>
 <image:title><![CDATA[]]></image:title>
 </image:image>
-</url>
-<url>
-<loc>https://tom-archive.github.io/tom-archive/test-page-2/</loc>
-<lastmod>2026-11-21T18:24:21+11:00</lastmod>
+<image:image>
+<image:loc>https://tomarchive.com/media/posts/8/gallery/Hat-2-Kings-Park-3-thumbnail.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://tomarchive.com/media/posts/8/gallery/Hat-3-Kings-Park-thumbnail.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://tomarchive.com/media/posts/8/gallery/Hat-4-Cottesloe-2-thumbnail.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://tomarchive.com/media/posts/8/gallery/Hat-5-Cottesloe-2-thumbnail.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+<image:image>
+<image:loc>https://tomarchive.com/media/posts/8/gallery/Hat-6-Cottesloe-thumbnail.jpg</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
 </url>
 </urlset>

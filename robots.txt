@@ -6,4 +6,4 @@ User-agent: CCBot
 Disallow: /
 User-agent: *
 Disallow:
-Sitemap: https://tom-archive.github.io/tom-archive/sitemap.xml
+Sitemap: https://tomarchive.com/sitemap.xml
