@@ -3,12 +3,60 @@
     <title>tomarchive.com</title>
     <link href="https://tomarchive.com/feed.xml" rel="self" />
     <link href="https://tomarchive.com" />
-    <updated>2026-12-05T15:08:45+11:00</updated>
+    <updated>2026-12-07T19:09:50+11:00</updated>
     <author>
         <name>Tom</name>
     </author>
     <id>https://tomarchive.com</id>
 
+    <entry>
+        <title>First Steps: Fixing a 1970s Mechanical Pedometer</title>
+        <author>
+            <name>Tom</name>
+        </author>
+        <link href="https://tomarchive.com/first-steps-fixing-a-1970s-mechanical-pedometer/"/>
+        <id>https://tomarchive.com/first-steps-fixing-a-1970s-mechanical-pedometer/</id>
+        <media:content url="https://tomarchive.com/media/posts/9/Pedometer-Box-Graphics.jpeg" medium="image" />
+
+        <updated>2026-12-07T16:58:05+11:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://tomarchive.com/media/posts/9/Pedometer-Box-Graphics.jpeg" alt="" />
+                    We’re semi-regulars at this vintage shop. It's been the source of several items we've bought to add some personality to our otherwise IKEA-dominated apartment. This time, something catches my eye in a locked cabinet by the till. Something shiny and round, like a stopwatch. I&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://tomarchive.com/media/posts/9/Pedometer-Box-Graphics.jpeg" class="type:primaryImage" alt="" /></p>
+                <p>We’re semi-regulars at this vintage shop. It's been the source of several items we've bought to add some personality to our otherwise IKEA-dominated apartment. This time, something catches my eye in a locked cabinet by the till. Something shiny and round, like a stopwatch. I ask to have a look at it. After taking a while to find the right key, the shop assistant reaches in and hands it to me.</p>
+<p>“Interesting thing that,” she says. “Made in England, 1970s.”</p>
+<p>I realise it is not a stopwatch, but a pedometer, and an unusual one at that. The <em>Smiths Stridemaster</em> doesn't count steps at all, but calculates the distance you've run. Its box, featuring some charming illustrations, proclaims it's the metric version. How continental.</p>
+<div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="3" data-is-empty="false">
+<figure class="gallery__item"><a href="https://tomarchive.com/media/posts/9/gallery/Pedometer-Box-Open-2.jpeg" data-size="2000x1500"><img loading="lazy" src="https://tomarchive.com/media/posts/9/gallery/Pedometer-Box-Open-2-thumbnail.jpeg" alt="" width="720" height="540"></a></figure>
+<figure class="gallery__item"><a href="https://tomarchive.com/media/posts/9/gallery/Pedometer-Front-2.jpeg" data-size="2000x2000"><img loading="lazy" src="https://tomarchive.com/media/posts/9/gallery/Pedometer-Front-2-thumbnail.jpeg" alt="" width="720" height="720"></a></figure>
+<figure class="gallery__item"><a href="https://tomarchive.com/media/posts/9/gallery/Pedometer-Back-2.jpeg" data-size="2000x2000"><img loading="lazy" src="https://tomarchive.com/media/posts/9/gallery/Pedometer-Back-2-thumbnail.jpeg" alt="" width="720" height="720"></a></figure>
+</div></div>
+<p>On its face are two dials: a black outer ring counting up to one kilometre, and a red inner ring counting up to 20 kilometres. A screw and dial on the reverse allows you to set your stride length to up to 1 metre. Once that’s set, clip it to your belt and each step moves the hands on by that amount. Reset it to zero by pushing in and twisting the knob on the side. Very clever.</p>
+<p>The only problem was that it didn’t work.</p>
+<p>It made a ticking noise when it was moved up and down, but the hands stayed resolutely at zero. The shop assistant moved the stride length to maximum and jogged up the road, returning slightly out of breath. Still nothing.</p>
+<p>“If it doesn’t work, it doesn’t work,” said the manager, and knocked the price down by 75%.</p>
+<p>At that price I would have bought it as a paperweight, so agreed to take it as a curiosity or, possibly, a little project. I also picked up a cassette of Chris Rea’s 1987 album, <em>Dancing with Strangers</em> for $1.</p>
+<h4><a href="https://youtu.be/h-3McYzh3Dc?si=MCUEAQqHeYBvNOwU" target="_blank" rel="noopener noreferrer">I Can't Dance to That</a></h4>
+<p>First I had to get the back off it. There was a small ridge around the circumference, but no notch or hinge. I tried fingernails to see if I could ease it open with pressure. No. Then dental floss, wrapped around and pulled in a sawing motion. Still no luck. Perhaps a kitchen knife? Nope, but it now has a small scratch on one side.</p>
+<p>At last, a plastic spatula levered off the back with a satisfying ‘pop’, revealing the mechanism inside.</p>
+<figure class="post__image"><img loading="lazy"  src="https://tomarchive.com/media/posts/9/Pedometer-Open-Back.jpeg" alt="" width="2000" height="1500" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://tomarchive.com/media/posts/9/responsive/Pedometer-Open-Back-xs.jpeg 640w ,https://tomarchive.com/media/posts/9/responsive/Pedometer-Open-Back-sm.jpeg 768w ,https://tomarchive.com/media/posts/9/responsive/Pedometer-Open-Back-md.jpeg 1024w ,https://tomarchive.com/media/posts/9/responsive/Pedometer-Open-Back-lg.jpeg 1366w ,https://tomarchive.com/media/posts/9/responsive/Pedometer-Open-Back-xl.jpeg 1600w ,https://tomarchive.com/media/posts/9/responsive/Pedometer-Open-Back-2xl.jpeg 1920w"></figure>
+<p>Inside was less busy than I'd anticipated: just three main components. The red 'Stride Adjust' wheel controls the position of an arm (above the red wheel). This arm sets the maximum swing of a pendulum (the circular silver weight to the left). At the other end of this pendulum is a pusher that advances a brass wheel. It's this brass wheel that moves the hands on the dial.</p>
+<p>Nothing looked obviously out of place. Each component moved freely when tested with my professional repair tool (a toothpick). But when I moved the whole thing up and down to simulate someone running, the pusher was sticking to the brass wheel, wobbling it back and forth rather than moving it on.</p>
+<p dir="auto">The answer was a small tension wire above the brass wheel, which should sit in a ridge around its edge. Mine had been resting beneath the wheel. I lifted it carefully into position. Bingo. The pendulum swung, the arm pushed the wheel on and came away cleanly, the hands ticked forward.</p>
+<p>I like to think it's been waiting years to do this.</p>
+<figure class="post__image"><img loading="lazy"  src="https://tomarchive.com/media/posts/9/Pedometer-GIF-2.gif" alt="" width="720" height="720"></figure>
+<p dir="auto">Getting the back on was its own ordeal. My clumsiness had dislodged the perspex window on the back, and my first time using epoxy glue didn't result in the neatest repair. Then came the harder part: snapping the metal back over its lip without breaking anything else. The solution was a reusable bottle cap which, with some padding, cradled the edge well enough that I could press the pieces back together.</p>
+<p dir="auto">With that, the Stridemaster was whole again. Scratched and a little gluey, but ready to go.</p>
+<h4><a href="https://youtu.be/BsrVx1c5_-Y?si=7dXsG1vn9DzLoLYl" target="_blank" rel="noopener noreferrer">Let's Dance</a></h4>
+<p>This is a clever little device. It's also, so far, an untested one. Now the mechanism actually functions, the next question is how well it works on the move.</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Through a Hat, Darkly</title>
         <author>
